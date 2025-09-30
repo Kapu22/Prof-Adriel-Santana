@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Despedida do Professor Adriel</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(135deg, #6a11cb, #2575fc);
+      color: white;
+      text-align: center;
+      overflow-x: hidden;
+    }
+
+    header {
+      padding: 50px 20px;
+      animation: fadeIn 2s ease-in-out;
+    }
+
+    header h1 {
+      font-size: 3rem;
+      margin-bottom: 10px;
+    }
+
+    header p {
+      font-size: 1.2rem;
+      opacity: 0.9;
+    }
+
+    .agradecimento {
+      max-width: 800px;
+      margin: 40px auto;
+      padding: 20px;
+      background: rgba(255, 255, 255, 0.1);
+      border-radius: 15px;
+      backdrop-filter: blur(10px);
+      animation: slideUp 1.5s ease-in-out;
+    }
+
+    .agradecimento h2 {
+      font-size: 2rem;
+      margin-bottom: 20px;
+    }
+
+    .agradecimento p {
+      font-size: 1.1rem;
+      line-height: 1.6;
+    }
+
+    footer {
+      margin-top: 50px;
+      padding: 20px;
+      font-size: 0.9rem;
+      opacity: 0.8;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(-20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes slideUp {
+      from { opacity: 0; transform: translateY(50px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .floating-hearts span {
+      position: absolute;
+      bottom: -50px;
+      font-size: 2rem;
+      animation: float 6s linear infinite;
+    }
+
+    @keyframes float {
+      0% { transform: translateY(0) scale(1); opacity: 1; }
+      100% { transform: translateY(-100vh) scale(1.5); opacity: 0; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Obrigado, Professor Adriel!</h1>
+    <p>Uma homenagem de seus alunos do terceirão</p>
+  </header>
+
+  <section class="agradecimento">
+    <h2>Mensagem de Gratidão</h2>
+    <p>
+      Professor Adriel, sua dedicação, paciência e paixão pelo ensino deixaram uma marca inesquecível em cada um de nós. 
+      As aulas de Física não foram apenas sobre fórmulas e cálculos, mas sobre enxergar o mundo com novos olhos. 
+      Obrigado por nos inspirar a acreditar no nosso potencial e a buscar sempre o conhecimento.
+    </p>
+    <p>
+      Desejamos sucesso em seus novos caminhos e que nunca se esqueça do impacto positivo que teve em nossas vidas.
+    </p>
+    <h3>Com carinho, seus alunos. ✨📚</h3>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 - Homenagem dos alunos ao Professor Adriel</p>
+  </footer>
+
+  <div class="floating-hearts">
+    <span style="left: 10%; animation-delay: 0s;">📘</span>
+    <span style="left: 30%; animation-delay: 2s;">🔭</span>
+    <span style="left: 50%; animation-delay: 4s;">🌟</span>
+    <span style="left: 70%; animation-delay: 1s;">🧪</span>
+    <span style="left: 90%; animation-delay: 3s;">📖</span>
+  </div>
+</body>
+</html>
